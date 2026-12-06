@@ -1,106 +1,56 @@
- <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:001A12,50:006B46,100:00FF99&height=220&section=header&text=SHUHAIB%20AP&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=DEVELOPER%20%7C%20CREATOR%20%7C%20INNOVATOR&descAlignY=58&animation=fadeIn&descSize=15" width="100%" />
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=800&color=00FF99&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Bot+Developer+%26+Automation+Enthusiast;Digital+Creator+%26+Marketer;Building+Ideas+Into+Reality;Think.+Build.+Innovate." />
+<div align="center">
+
+<img src="assets/card.svg" alt="Shuhaib AP — developer identity card" width="100%"/>
+
 <br/>
-<img src="https://komarev.com/ghpvc/?username=shuhbap&style=for-the-badge&color=00C781&label=PROFILE+VIEWS"/>
-</div>
 
-⸻
+<img src="assets/title-stack.svg" alt="Tech stack" width="100%"/>
 
-ABOUT ME
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,nodejs,react,nextjs,express,mongodb,mysql,git,github,linux,vercel&theme=dark&perline=14" alt="HTML, CSS, JavaScript, TypeScript, Node.js, React, Next.js, Express, MongoDB, MySQL, Git, GitHub, Linux, Vercel"/><img src="assets/badge-render.svg" alt="Render" height="48" align="top"/>
 
-<img align="right" width="145" src="https://github.com/shuhbap.png" />
+<br/><br/>
 
-I’m Shuhaib AP, a developer and digital creator passionate about technology, automation, and innovation.
+<img src="assets/title-projects.svg" alt="Featured projects" width="100%"/>
 
-* Building modern web applications.
-* Developing bots and automation systems.
-* Exploring AI and emerging technologies.
-* Working with digital marketing and branding.
-* Turning ideas into practical digital products.
+<!--PROJECTS:START-->
+<p align="center">
+  <a href="https://github.com/Shuhaiiiiib/Cosmo"><img src="assets/project-1.svg" width="49%" alt="Cosmo — repository card"/></a>
+  <a href="https://github.com/Shuhaiiiiib/Meow-Bot"><img src="assets/project-2.svg" width="49%" alt="Meow-Bot — repository card"/></a>
+</p>
+<!--PROJECTS:END-->
 
-Development × Marketing × Creativity × Technology × Business
+<a href="https://github.com/Shuhaiiiiib?tab=repositories"><sub><b>EXPLORE ALL REPOSITORIES  ›</b></sub></a>
 
-<br clear="right"/>
+<br/><br/>
 
-⸻
+<img src="assets/title-achievements.svg" alt="Achievements and trophies" width="100%"/>
 
-TECH STACK & TOOLS
+<img src="assets/achievements.svg" alt="GitHub achievements and trophy case" width="100%"/>
 
-<div align="center">
+<br/>
 
-Languages
+<img src="assets/title-stats.svg" alt="Stats and streak" width="100%"/>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,nodejs,python,php&theme=dark"/>
+<img src="assets/stats.svg" alt="GitHub statistics, contribution streak and top languages" width="100%"/>
 
-Frameworks
+<br/>
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,express,bootstrap,tailwind&theme=dark"/>
+<img src="assets/title-snake.svg" alt="Contribution snake" width="100%"/>
 
-Database & Backend
+<img src="assets/snake.svg" alt="Contribution graph snake animation" width="100%"/>
 
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,firebase,supabase&theme=dark"/>
+<br/><br/>
 
-Tools & Platforms
+<img src="assets/title-connect.svg" alt="Connect" width="100%"/>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,vercel,render,docker&theme=dark"/>
-</div>
+<a href="https://shuhaibap.com"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="46"/></a>
+<a href="https://github.com/Shuhaiiiiib"><img src="assets/btn-github.svg" alt="GitHub" height="46"/></a>
+<a href="https://www.linkedin.com/in/shuhabap"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="46"/></a>
+<a href="https://www.instagram.com/shuhaiiiiiiiiiiib"><img src="assets/btn-instagram.svg" alt="Instagram" height="46"/></a>
+<a href="https://x.com/abhiiiiiyh"><img src="assets/btn-x.svg" alt="X / Twitter" height="46"/></a>
 
-⸻
+<br/><br/>
 
-FEATURED PROJECTS
+<img src="assets/footer.svg" alt="Thanks for visiting — Shuhaib AP" width="100%"/>
 
-<div align="center">
-<a href="https://github.com/shuhbap/Meow-Bot">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=shuhbap&repo=Meow-Bot&theme=transparent&title_color=00FF99&text_color=FFFFFF&icon_color=00FF99&border_color=00C781" width="100%"/>
-</a>
-<a href="https://github.com/shuhbap?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-003D2B?style=for-the-badge&logo=github&logoColor=00FF99"/>
-</a>
-</div>
-
-⸻
-
-GITHUB ACHIEVEMENTS
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=shuhbap&theme=matrix&no-frame=true&no-bg=true&margin-w=8&column=4" width="100%"/>
-</div>
-
-⸻
-
-GITHUB STATISTICS
-
-<div align="center">
-<img src="./profile/stats.svg" width="100%" alt="GitHub Statistics"/>
-<img src="./profile/top-langs.svg" width="100%" alt="Top Languages"/>
-</div>
-
-⸻
-
-CONTRIBUTION SNAKE
-
-<div align="center">
-<img src="./profile/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
-</div>
-
-⸻
-
-CONNECT WITH ME
-
-<div align="center">
-<a href="https://shuhaibap.com">
-<img src="https://img.shields.io/badge/WEBSITE-00C781?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-<a href="https://github.com/shuhbap">
-<img src="https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</div>
-<div align="center">
-
-THINK. BUILD. BREAK. IMPROVE. REPEAT.
-
-Thanks for visiting my profile.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF99,50:006B46,100:001A12&height=110&section=footer" width="100%"/>
 </div>
