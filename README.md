@@ -16,6 +16,7 @@
 <p align="center">
   <a href="https://github.com/Shuhaiiiiib/Cosmo"><img src="assets/project-1.svg" width="49%" alt="Cosmo — repository card"/></a>
   <a href="https://github.com/Shuhaiiiiib/Meow-Bot"><img src="assets/project-2.svg" width="49%" alt="Meow-Bot — repository card"/></a>
+  <a href="https://github.com/Shuhaiiiiib/Test"><img src="assets/project-3.svg" width="49%" alt="Test — repository card"/></a>
 </p>
 <!--PROJECTS:END-->
 

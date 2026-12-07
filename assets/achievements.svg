@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360" role="img" aria-label="GitHub achievements and trophies">
+<title>GitHub achievements and trophies</title>
+<defs>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#00FF99"/><stop offset=".5" stop-color="#006B46"/><stop offset="1" stop-color="#00FF99"/>
+  </linearGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFFFFF" stop-opacity=".075"/><stop offset=".45" stop-color="#FFFFFF" stop-opacity=".015"/>
+    <stop offset="1" stop-color="#00FF99" stop-opacity=".035"/>
+  </linearGradient>
+  <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#006B46"/><stop offset="1" stop-color="#00FF99"/>
+  </linearGradient>
+  <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#00FF99" stop-opacity="0"/><stop offset="1" stop-color="#00FF99" stop-opacity=".07"/>
+  </linearGradient>
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+    <path d="M30 0H0V30" fill="none" stroke="#00FF99" stroke-opacity=".045" stroke-width="1"/>
+  </pattern>
+  <clipPath id="clip"><rect width="900" height="360" rx="24"/></clipPath>
+  <filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="42"/></filter>
+  <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter></defs>
+
+  <rect width="900" height="360" rx="24" fill="#020806"/>
+  <g clip-path="url(#clip)">
+    <rect width="900" height="360" fill="url(#grid)"/>
+    <circle cx="126.00000000000001" cy="72" r="115.2" fill="#00FF99" opacity=".13" filter="url(#blur)">
+             <animate attributeName="opacity" values=".08;.18;.08" dur="7s" repeatCount="indefinite"/></circle>
+           <circle cx="810" cy="331.2" r="129.6" fill="#006B46" opacity=".32" filter="url(#blur)">
+             <animate attributeName="opacity" values=".22;.4;.22" dur="9s" repeatCount="indefinite"/></circle>
+    <rect x="0" y="-90" width="900" height="90" fill="url(#scan)">
+      <animate attributeName="y" values="-90;360" dur="9s" repeatCount="indefinite"/></rect>
+  </g>
+  <rect x="1" y="1" width="898" height="358" rx="24" fill="url(#glass)"/>
+  <rect x="1" y="1" width="898" height="358" rx="24" fill="none" stroke="url(#edge)" stroke-opacity=".5" stroke-width="1.2"/>
+  <rect x="1" y="1" width="898" height="358" rx="24" fill="none" stroke="#00FF99" stroke-width="2.2"
+        pathLength="1000" stroke-dasharray="70 930" stroke-linecap="round" filter="url(#glow)">
+    <animate attributeName="stroke-dashoffset" from="0" to="-1000" dur="15s" repeatCount="indefinite"/></rect><text x="48" y="46" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="11" letter-spacing="3" fill="#00FF99" fill-opacity=".85">EARNED ON GITHUB</text>
+  <line x1="196" y1="42" x2="852" y2="42" stroke="#00FF99" stroke-opacity=".12"/>
+    <polygon points="148.5,72.0 183.1,92.0 183.1,132.0 148.5,152.0 113.9,132.0 113.9,92.0" fill="#00FF99" fill-opacity=".06" stroke="#00FF99" stroke-opacity=".35" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values=".25;.8;.25" dur="4s" repeatCount="indefinite"/></polygon>
+    <polygon points="148.5,82.0 174.5,97.0 174.5,127.0 148.5,142.0 122.5,127.0 122.5,97.0" fill="none" stroke="#006B46" stroke-width="1.2"/>
+    <text x="148.5" y="123" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="800" fill="#00FF99" filter="url(#glow)">S</text>
+    <text x="148.5" y="180" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="700" fill="#D7F5E8">Starstruck</text>
+    <text text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11.5" fill="#6FA58C">
+      <tspan x="148.5" y="200">Created a repository that</tspan><tspan x="148.5" y="215">has 16 stars.</tspan></text>
+    <polygon points="349.5,72.0 384.1,92.0 384.1,132.0 349.5,152.0 314.9,132.0 314.9,92.0" fill="#00FF99" fill-opacity=".06" stroke="#00FF99" stroke-opacity=".35" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values=".25;.8;.25" dur="5s" repeatCount="indefinite"/></polygon>
+    <polygon points="349.5,82.0 375.5,97.0 375.5,127.0 349.5,142.0 323.5,127.0 323.5,97.0" fill="none" stroke="#006B46" stroke-width="1.2"/>
+    <text x="349.5" y="123" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="800" fill="#00FF99" filter="url(#glow)">Q</text>
+    <text x="349.5" y="180" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="700" fill="#D7F5E8">Quickdraw</text>
+    <text text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11.5" fill="#6FA58C">
+      <tspan x="349.5" y="200">Closed an issue or pull</tspan><tspan x="349.5" y="215">request within 5 minutes of</tspan><tspan x="349.5" y="230">opening.</tspan></text>
+    <polygon points="550.5,72.0 585.1,92.0 585.1,132.0 550.5,152.0 515.9,132.0 515.9,92.0" fill="#00FF99" fill-opacity=".06" stroke="#00FF99" stroke-opacity=".35" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values=".25;.8;.25" dur="6s" repeatCount="indefinite"/></polygon>
+    <polygon points="550.5,82.0 576.5,97.0 576.5,127.0 550.5,142.0 524.5,127.0 524.5,97.0" fill="none" stroke="#006B46" stroke-width="1.2"/>
+    <text x="550.5" y="123" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="800" fill="#00FF99" filter="url(#glow)">Y</text>
+    <text x="550.5" y="180" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="700" fill="#D7F5E8">YOLO</text>
+    <text text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11.5" fill="#6FA58C">
+      <tspan x="550.5" y="200">Merged a pull request</tspan><tspan x="550.5" y="215">without a code review.</tspan></text>
+    <polygon points="751.5,72.0 786.1,92.0 786.1,132.0 751.5,152.0 716.9,132.0 716.9,92.0" fill="#00FF99" fill-opacity=".06" stroke="#00FF99" stroke-opacity=".35" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values=".25;.8;.25" dur="7s" repeatCount="indefinite"/></polygon>
+    <polygon points="751.5,82.0 777.5,97.0 777.5,127.0 751.5,142.0 725.5,127.0 725.5,97.0" fill="none" stroke="#006B46" stroke-width="1.2"/>
+    <text x="751.5" y="123" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="800" fill="#00FF99" filter="url(#glow)">D</text>
+    <text x="751.5" y="180" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="700" fill="#D7F5E8">Developer Program</text>
+    <text text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11.5" fill="#6FA58C">
+      <tspan x="751.5" y="200">Member of the GitHub</tspan><tspan x="751.5" y="215">Developer Program.</tspan></text><text x="48" y="266" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="11" letter-spacing="3" fill="#00FF99" fill-opacity=".85">TROPHY CASE</text>
+  <line x1="152" y1="262" x2="852" y2="262" stroke="#00FF99" stroke-opacity=".12"/><rect x="48" y="280" width="189" height="62" rx="14" fill="#00FF99" fill-opacity=".05" stroke="#00FF99" stroke-opacity=".22"/>
+    <text x="64" y="302" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="10" letter-spacing="2" fill="#6FA58C">MOST STARRED</text>
+    <text x="64" y="328" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="700" fill="#00FF99">Cosmo · 18</text><rect x="253" y="280" width="189" height="62" rx="14" fill="#00FF99" fill-opacity=".05" stroke="#00FF99" stroke-opacity=".22"/>
+    <text x="269" y="302" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="10" letter-spacing="2" fill="#6FA58C">TOTAL FORKS</text>
+    <text x="269" y="328" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="700" fill="#00FF99">21</text><rect x="458" y="280" width="189" height="62" rx="14" fill="#00FF99" fill-opacity=".05" stroke="#00FF99" stroke-opacity=".22"/>
+    <text x="474" y="302" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="10" letter-spacing="2" fill="#6FA58C">TOP LANGUAGE</text>
+    <text x="474" y="328" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="700" fill="#00FF99">JavaScript</text><rect x="663" y="280" width="189" height="62" rx="14" fill="#00FF99" fill-opacity=".05" stroke="#00FF99" stroke-opacity=".22"/>
+    <text x="679" y="302" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="10" letter-spacing="2" fill="#6FA58C">RECENTLY ACTIVE</text>
+    <text x="679" y="328" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="700" fill="#00FF99">Test</text>
+</svg>
