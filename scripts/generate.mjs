@@ -48,6 +48,11 @@ const CFG = {
   year: new Date().getUTCFullYear(),
 };
 
+// MOTION=minimal (default): calm card, only the typing line + status dot move.
+// MOTION=full: adds scanline, border chase, rotating rings, shimmer, waves.
+const FULL = (process.env.MOTION || 'minimal') === 'full';
+const mo = (svg) => (FULL ? svg : '');
+
 const C = {
   bg: '#020806',
   primary: '#00FF99',
@@ -143,19 +148,19 @@ function chrome(W, H, { r = 22, chase = 12, blobs = true } = {}) {
     ${
       blobs
         ? `<circle cx="${W * 0.14}" cy="${H * 0.2}" r="${Math.min(W, H) * 0.32}" fill="${C.primary}" opacity=".13" filter="url(#blur)">
-             <animate attributeName="opacity" values=".08;.18;.08" dur="7s" repeatCount="indefinite"/></circle>
+             ${mo('<animate attributeName="opacity" values=".08;.18;.08" dur="7s" repeatCount="indefinite"/>')}</circle>
            <circle cx="${W * 0.9}" cy="${H * 0.92}" r="${Math.min(W, H) * 0.36}" fill="${C.secondary}" opacity=".32" filter="url(#blur)">
-             <animate attributeName="opacity" values=".22;.4;.22" dur="9s" repeatCount="indefinite"/></circle>`
+             ${mo('<animate attributeName="opacity" values=".22;.4;.22" dur="9s" repeatCount="indefinite"/>')}</circle>`
         : ''
     }
-    <rect x="0" y="-90" width="${W}" height="90" fill="url(#scan)">
-      <animate attributeName="y" values="-90;${H}" dur="${chase * 0.6}s" repeatCount="indefinite"/></rect>
+    ${mo(`<rect x="0" y="-90" width="${W}" height="90" fill="url(#scan)">
+      <animate attributeName="y" values="-90;${H}" dur="${chase * 0.6}s" repeatCount="indefinite"/></rect>`)}
   </g>
   <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="${r}" fill="url(#glass)"/>
   <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="${r}" fill="none" stroke="url(#edge)" stroke-opacity=".5" stroke-width="1.2"/>
-  <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="${r}" fill="none" stroke="${C.primary}" stroke-width="2.2"
+  ${mo(`<rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="${r}" fill="none" stroke="${C.primary}" stroke-width="2.2"
         pathLength="1000" stroke-dasharray="70 930" stroke-linecap="round" filter="url(#glow)">
-    <animate attributeName="stroke-dashoffset" from="0" to="-1000" dur="${chase}s" repeatCount="indefinite"/></rect>`;
+    <animate attributeName="stroke-dashoffset" from="0" to="-1000" dur="${chase}s" repeatCount="indefinite"/></rect>`)}`;
   return { defs, body };
 }
 
@@ -252,13 +257,11 @@ function heroCard(d) {
   <clipPath id="av"><circle cx="${cx}" cy="${cy}" r="62"/></clipPath>
   <linearGradient id="nameGrad" gradientUnits="userSpaceOnUse" x1="270" y1="0" x2="570" y2="0" spreadMethod="reflect">
     <stop offset="0" stop-color="#EFFFF8"/><stop offset=".5" stop-color="${C.primary}"/><stop offset="1" stop-color="#7DFFC9"/>
-    <animate attributeName="x1" values="270;570;270" dur="8s" repeatCount="indefinite"/>
-    <animate attributeName="x2" values="570;870;570" dur="8s" repeatCount="indefinite"/>
+    ${mo('<animate attributeName="x1" values="270;570;270" dur="8s" repeatCount="indefinite"/><animate attributeName="x2" values="570;870;570" dur="8s" repeatCount="indefinite"/>')}
   </linearGradient>
   <linearGradient id="tagGrad" gradientUnits="userSpaceOnUse" x1="120" y1="0" x2="460" y2="0" spreadMethod="reflect">
     <stop offset="0" stop-color="${C.muted}"/><stop offset=".5" stop-color="${C.primary}"/><stop offset="1" stop-color="${C.muted}"/>
-    <animate attributeName="x1" values="120;460;120" dur="9s" repeatCount="indefinite"/>
-    <animate attributeName="x2" values="460;800;460" dur="9s" repeatCount="indefinite"/>
+    ${mo('<animate attributeName="x1" values="120;460;120" dur="9s" repeatCount="indefinite"/><animate attributeName="x2" values="460;800;460" dur="9s" repeatCount="indefinite"/>')}
   </linearGradient>`;
 
   const content = `
@@ -272,9 +275,9 @@ function heroCard(d) {
 
   <!-- avatar -->
   <circle cx="${cx}" cy="${cy}" r="90" fill="none" stroke="${C.secondary}" stroke-opacity=".6" stroke-dasharray="3 9">
-    <animateTransform attributeName="transform" type="rotate" from="360 ${cx} ${cy}" to="0 ${cx} ${cy}" dur="30s" repeatCount="indefinite"/></circle>
+    ${mo(`<animateTransform attributeName="transform" type="rotate" from="360 ${cx} ${cy}" to="0 ${cx} ${cy}" dur="30s" repeatCount="indefinite"/>`)}</circle>
   <circle cx="${cx}" cy="${cy}" r="79" fill="none" stroke="${C.primary}" stroke-width="2" stroke-dasharray="46 24" stroke-linecap="round" filter="url(#glow)">
-    <animateTransform attributeName="transform" type="rotate" from="0 ${cx} ${cy}" to="360 ${cx} ${cy}" dur="18s" repeatCount="indefinite"/></circle>
+    ${mo(`<animateTransform attributeName="transform" type="rotate" from="0 ${cx} ${cy}" to="360 ${cx} ${cy}" dur="18s" repeatCount="indefinite"/>`)}</circle>
   <circle cx="${cx}" cy="${cy}" r="68" fill="none" stroke="${C.primary}" stroke-opacity=".55" stroke-width="2"/>
   ${avatar}
   <text x="${cx}" y="284" text-anchor="middle" font-family="${MONO}" font-size="13" fill="${C.primary}">@${esc(d.login)}</text>
@@ -317,9 +320,9 @@ function banner(n, label) {
   <rect x="38" y="14" width="3" height="20" rx="1.5" fill="${C.primary}" filter="url(#glow)"/>
   <text x="54" y="30" font-family="${SANS}" font-size="17" font-weight="700" fill="${C.text}" textLength="${lw}" lengthAdjust="spacing">${esc(label)}</text>
   <rect x="${x0}" y="23" width="${W - x0 - 4}" height="1.4" fill="url(#ln)"/>
-  <circle cy="23.7" r="3" fill="${C.primary}" filter="url(#glow)">
+  ${mo(`<circle cy="23.7" r="3" fill="${C.primary}" filter="url(#glow)">
     <animate attributeName="cx" values="${x0};${W - 6}" dur="5s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.8;1" dur="5s" repeatCount="indefinite"/></circle>`;
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.8;1" dur="5s" repeatCount="indefinite"/></circle>`)}`;
   return svgWrap(W, H, label, defs, body);
 }
 
@@ -366,7 +369,7 @@ function achievementsCard(d) {
     const lines = wrap(a.desc, 28, 3);
     out += `
     <polygon points="${hex(cx, 112, 40)}" fill="${C.primary}" fill-opacity=".06" stroke="${C.primary}" stroke-opacity=".35" stroke-width="1.5">
-      <animate attributeName="stroke-opacity" values=".25;.8;.25" dur="${4 + i}s" repeatCount="indefinite"/></polygon>
+      ${mo(`<animate attributeName="stroke-opacity" values=".25;.8;.25" dur="${4 + i}s" repeatCount="indefinite"/>`)}</polygon>
     <polygon points="${hex(cx, 112, 30)}" fill="none" stroke="${C.secondary}" stroke-width="1.2"/>
     <text x="${cx}" y="123" text-anchor="middle" font-family="${SANS}" font-size="30" font-weight="800" fill="${C.primary}" filter="url(#glow)">${a.mark}</text>
     <text x="${cx}" y="180" text-anchor="middle" font-family="${SANS}" font-size="15.5" font-weight="700" fill="${C.text}">${esc(a.name)}</text>
@@ -464,7 +467,7 @@ function footer(d) {
   const wave = (y, amp, dur, op, dir) => {
     const seg = `t150 0 `.repeat(10);
     return `<path d="M-300 ${y} q75 ${-amp} 150 0 ${seg}" fill="none" stroke="${C.primary}" stroke-opacity="${op}" stroke-width="1.5">
-      <animateTransform attributeName="transform" type="translate" from="${dir > 0 ? 0 : -300} 0" to="${dir > 0 ? -300 : 0} 0" dur="${dur}s" repeatCount="indefinite"/></path>`;
+      ${mo(`<animateTransform attributeName="transform" type="translate" from="${dir > 0 ? 0 : -300} 0" to="${dir > 0 ? -300 : 0} 0" dur="${dur}s" repeatCount="indefinite"/>`)}</path>`;
   };
   const content = `
   <g clip-path="url(#clip)">${wave(132, 18, 9, 0.35, 1)}${wave(136, 12, 13, 0.2, -1)}</g>
