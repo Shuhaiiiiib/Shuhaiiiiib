@@ -1,68 +1,58 @@
-
-name: Update GitHub Profile
+name: Update profile card
 
 on:
   schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
+    - cron: "17 */6 * * *" # every 6 hours (UTC)
+  workflow_dispatch: # manual run button in the Actions tab
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/update-card.yml"
 
 permissions:
-  contents: write
+  contents: write # lets the job commit the refreshed assets
 
 concurrency:
-  group: profile-update
-  cancel-in-progress: false
+  group: update-profile-card
+  cancel-in-progress: true
 
 jobs:
-  update-profile:
+  update:
     runs-on: ubuntu-latest
-
+    timeout-minutes: 10
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v6
+      - name: Check out repository
+        uses: actions/checkout@v4
 
-      - name: Create profile directory
-        run: mkdir -p profile dist
-
-      - name: Generate GitHub Stats
-        uses: stats-organization/github-readme-stats-action@v2
+      # Contribution snake → dist/snake.svg (framed later by scripts/generate.mjs)
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@v3
         with:
-          card: stats
-          options: username=shuhbap&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF99&icon_color=00FF99&text_color=FFFFFF
-          path: profile/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Generate Top Languages
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: top-langs
-          options: username=shuhbap&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=00FF99&text_color=FFFFFF
-          path: profile/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Generate Contribution Snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: shuhbap
+          github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/snake.svg?color_snake=#00ff99&color_dots=#0a1f17,#0b3d2a,#006b46,#00c778,#00ff99&color_dot_border=#020806
 
-      - name: Copy Snake Images
-        run: |
-          cp dist/github-contribution-grid-snake.svg profile/
-          cp dist/github-contribution-grid-snake-dark.svg profile/
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
 
-      - name: Commit Generated Images
+      # Identity card, stats, streak, trophies, project cards, buttons, footer
+      - name: Generate card assets
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+        run: node scripts/generate.mjs
+
+      - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git add profile/
-
-          if ! git diff --cached --quiet; then
-            git commit -m "chore: update GitHub profile graphics"
-            git push
+          git add -A assets README.md
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
           else
-            echo "No profile graphics changes."
+            git commit -m "chore: refresh profile card assets"
+            git push
           fi
