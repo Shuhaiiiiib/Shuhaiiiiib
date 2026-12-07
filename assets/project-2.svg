@@ -28,17 +28,14 @@
   <g clip-path="url(#clip)">
     <rect width="440" height="216" fill="url(#grid)"/>
     <circle cx="61.60000000000001" cy="43.2" r="69.12" fill="#00FF99" opacity=".13" filter="url(#blur)">
-             <animate attributeName="opacity" values=".08;.18;.08" dur="7s" repeatCount="indefinite"/></circle>
+             </circle>
            <circle cx="396" cy="198.72" r="77.75999999999999" fill="#006B46" opacity=".32" filter="url(#blur)">
-             <animate attributeName="opacity" values=".22;.4;.22" dur="9s" repeatCount="indefinite"/></circle>
-    <rect x="0" y="-90" width="440" height="90" fill="url(#scan)">
-      <animate attributeName="y" values="-90;216" dur="7.8s" repeatCount="indefinite"/></rect>
+             </circle>
+    
   </g>
   <rect x="1" y="1" width="438" height="214" rx="20" fill="url(#glass)"/>
   <rect x="1" y="1" width="438" height="214" rx="20" fill="none" stroke="url(#edge)" stroke-opacity=".5" stroke-width="1.2"/>
-  <rect x="1" y="1" width="438" height="214" rx="20" fill="none" stroke="#00FF99" stroke-width="2.2"
-        pathLength="1000" stroke-dasharray="70 930" stroke-linecap="round" filter="url(#glow)">
-    <animate attributeName="stroke-dashoffset" from="0" to="-1000" dur="13s" repeatCount="indefinite"/></rect>
+  
   <text x="28" y="40" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="10.5" letter-spacing="3" fill="#6FA58C">FEATURED // 02</text>
   <rect x="310" y="24" width="102" height="22" rx="11" fill="#00FF99" fill-opacity=".08" stroke="#00FF99" stroke-opacity=".3"/>
          <text x="361" y="39" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="10" letter-spacing="1.5" fill="#00FF99">JAVASCRIPT</text>

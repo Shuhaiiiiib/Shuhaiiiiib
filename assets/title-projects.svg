@@ -8,7 +8,5 @@
   <rect x="38" y="14" width="3" height="20" rx="1.5" fill="#00FF99" filter="url(#glow)"/>
   <text x="54" y="30" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#D7F5E8" textLength="238" lengthAdjust="spacing">FEATURED PROJECTS</text>
   <rect x="344" y="23" width="552" height="1.4" fill="url(#ln)"/>
-  <circle cy="23.7" r="3" fill="#00FF99" filter="url(#glow)">
-    <animate attributeName="cx" values="344;894" dur="5s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.8;1" dur="5s" repeatCount="indefinite"/></circle>
+  
 </svg>
