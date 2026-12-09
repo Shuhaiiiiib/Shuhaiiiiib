@@ -39,9 +39,9 @@
   <text x="48" y="46" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="11" letter-spacing="3" fill="#00FF99" fill-opacity=".85">STREAK</text>
   <circle cx="140" cy="172" r="62" fill="none" stroke="#0A1F17" stroke-width="10"/>
   <circle cx="140" cy="172" r="62" fill="none" stroke="#00FF99" stroke-width="10" stroke-linecap="round"
-          stroke-dasharray="389.6" stroke-dashoffset="0.0" transform="rotate(-90 140 172)" filter="url(#glow)">
-    <animate attributeName="stroke-dashoffset" from="389.6" to="0.0" dur="1.8s" begin="0s"/></circle>
-  <text x="140" y="180" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="38" font-weight="800" fill="#00FF99">3</text>
+          stroke-dasharray="389.6" stroke-dashoffset="389.6" transform="rotate(-90 140 172)" filter="url(#glow)">
+    <animate attributeName="stroke-dashoffset" from="389.6" to="389.6" dur="1.8s" begin="0s"/></circle>
+  <text x="140" y="180" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="38" font-weight="800" fill="#00FF99">0</text>
   <text x="140" y="200" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="10" letter-spacing="2" fill="#6FA58C">DAYS</text>
   <text x="140" y="270" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="10" letter-spacing="2" fill="#9FCDB9">CURRENT STREAK</text>
   <text x="262" y="96" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="10" letter-spacing="2" fill="#6FA58C">LONGEST STREAK · 12 MO</text>
