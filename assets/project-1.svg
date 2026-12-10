@@ -45,7 +45,7 @@
   </text>
   <line x1="28" y1="172" x2="412" y2="172" stroke="#00FF99" stroke-opacity=".14"/>
   <polygon points="36.0,184.5 37.9,189.5 43.1,189.7 39.0,193.0 40.4,198.1 36.0,195.2 31.6,198.1 33.0,193.0 28.9,189.7 34.1,189.5" fill="#00FF99"/>
-  <text x="50" y="197" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="13" fill="#D7F5E8">19</text>
+  <text x="50" y="197" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="13" fill="#D7F5E8">20</text>
   <g transform="translate(106 186)" fill="none" stroke="#00FF99" stroke-width="1.5" stroke-linecap="round">
     <circle cx="0" cy="0" r="2.4"/><circle cx="10" cy="0" r="2.4"/><circle cx="5" cy="12" r="2.4"/>
     <path d="M0 2.4V5q0 3 5 5M10 2.4V5q0 3-5 5"/></g>
