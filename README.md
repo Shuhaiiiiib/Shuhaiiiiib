@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./terminal.svg" width="600" alt="Shuhaib AP, Full Stack Developer" />
+<img src="./setup.gif" width="700" alt="Shuhaib AP, Full Stack Developer" />
 
 <br>
 
