@@ -1,57 +1,45 @@
 <div align="center">
 
-<img src="assets/card.svg" alt="Shuhaib AP — developer identity card" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Shuhaib%20AP&fontSize=55&fontAlignY=35&desc=Full%20Stack%20Developer&descAlignY=55" width="100%" alt="Shuhaib AP" />
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;WhatsApp+Bot+%26+Automation;AI+Integration+%26+APIs;SEO+%26+Digital+Marketing" alt="Typing intro" />
 
-<img src="assets/title-stack.svg" alt="Tech stack" width="100%"/>
+[![Portfolio](https://img.shields.io/badge/Portfolio-shuhaibap.com-000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shuhaibap.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-shuhbap-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/shuhbap)
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,nodejs,react,nextjs,express,mongodb,mysql,git,github,linux,vercel&theme=dark&perline=14" alt="HTML, CSS, JavaScript, TypeScript, Node.js, React, Next.js, Express, MongoDB, MySQL, Git, GitHub, Linux, Vercel"/><img src="assets/badge-render.svg" alt="Render" height="48" align="top"/>
+</div>
 
-<br/><br/>
+## 👋 About Me
 
-<img src="assets/title-projects.svg" alt="Featured projects" width="100%"/>
+- 💻 Full stack developer
+- 🤖 I build WhatsApp bots and automation
+- 🧠 Working with AI integration and APIs
+- 📈 Also into SEO and digital marketing
+- 🔭 Currently building **AFIYA-MD**
 
-<!--PROJECTS:START-->
-<p align="center">
-  <a href="https://github.com/Shuhaiiiiib/Cosmo"><img src="assets/project-1.svg" width="49%" alt="Cosmo — repository card"/></a>
-  <a href="https://github.com/Shuhaiiiiib/Meow-Bot"><img src="assets/project-2.svg" width="49%" alt="Meow-Bot — repository card"/></a>
-  <a href="https://github.com/Shuhaiiiiib/Test"><img src="assets/project-3.svg" width="49%" alt="Test — repository card"/></a>
-</p>
-<!--PROJECTS:END-->
+## 🛠️ Tech Stack
 
-<a href="https://github.com/Shuhaiiiiib?tab=repositories"><sub><b>EXPLORE ALL REPOSITORIES  ›</b></sub></a>
+<div align="center">
 
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=js,ts,nodejs,react,nextjs,python,mongodb,mysql,git,docker,vercel&perline=6" alt="Tech stack" />
 
-<img src="assets/title-achievements.svg" alt="Achievements and trophies" width="100%"/>
+</div>
 
-<img src="assets/achievements.svg" alt="GitHub achievements and trophy case" width="100%"/>
+## 📊 GitHub Stats
 
-<br/>
+<div align="center">
 
-<img src="assets/title-stats.svg" alt="Stats and streak" width="100%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=shuhbap&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shuhbap&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages" />
 
-<img src="assets/stats.svg" alt="GitHub statistics, contribution streak and top languages" width="100%"/>
+<img src="https://streak-stats.demolab.com?user=shuhbap&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-<br/>
+</div>
 
-<img src="assets/title-snake.svg" alt="Contribution snake" width="100%"/>
+<div align="center">
 
-<img src="assets/snake.svg" alt="Contribution graph snake animation" width="100%"/>
+<img src="https://komarev.com/ghpvc/?username=shuhbap&style=flat-square" alt="Profile views" />
 
-<br/><br/>
-
-<img src="assets/title-connect.svg" alt="Connect" width="100%"/>
-
-<a href="https://shuhaibap.com"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="46"/></a>
-<a href="https://github.com/Shuhaiiiiib"><img src="assets/btn-github.svg" alt="GitHub" height="46"/></a>
-<a href="https://www.linkedin.com/in/shuhabap"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="46"/></a>
-<a href="https://www.instagram.com/shuhaiiiiiiiiiiib"><img src="assets/btn-instagram.svg" alt="Instagram" height="46"/></a>
-<a href="https://x.com/abhiiiiiyh"><img src="assets/btn-x.svg" alt="X / Twitter" height="46"/></a>
-
-<br/><br/>
-
-<img src="assets/footer.svg" alt="Thanks for visiting — Shuhaib AP" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="" />
 
 </div>
